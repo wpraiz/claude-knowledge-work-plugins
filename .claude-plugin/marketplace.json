@@ -84,6 +84,11 @@
       }
     },
     {
+      "name": "repo-analyzer",
+      "source": "./repo-analyzer",
+      "description": "Deep repository analysis — architecture mapping, code quality metrics, dependency auditing, security scanning, tech debt assessment, and onboarding guide generation. Works with any codebase."
+    },
+    {
       "name": "engineering",
       "source": "./engineering",
       "description": "Streamline engineering workflows — standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone."

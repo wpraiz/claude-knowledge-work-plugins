@@ -1,0 +1,8 @@
+{
+  "name": "repo-analyzer",
+  "version": "1.0.0",
+  "description": "Deep repository analysis — architecture mapping, code quality metrics, dependency auditing, security scanning, tech debt assessment, and onboarding guide generation. Works with any codebase or connected source control.",
+  "author": {
+    "name": "Anthropic"
+  }
+}
